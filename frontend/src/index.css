@@ -1,0 +1,5 @@
+/* Reset default vite styles to void collision with App.css */
+body {
+  margin: 0;
+  font-family: inherit;
+}
